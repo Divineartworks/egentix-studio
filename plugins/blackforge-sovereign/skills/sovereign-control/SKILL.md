@@ -13,12 +13,12 @@ Connects Claude Code to your locally installed BlackForge Sovereign Intelligence
 - Python 3.11+ (uses `$BLACKFORGE_EVOLUTION_ROOT/.venv/bin/python` when present, otherwise `python3` on PATH).
 - Optional: live specialist daemon on `http://127.0.0.1:11438` (otherwise tools fall back cleanly to offline deterministic CPU evaluation).
 
-## Available Capabilities (22 MCP Tools)
+## Available Capabilities (22 Exact MCP Tools)
 
-- **Arbitration & Routing:** `bf_arbitrate`, `bf_decide`, `bf_succession_drill`, `bf_health`, `bf_watchdog`
+- **Arbitration, Routing & Continuity:** `bf_decide`, `bf_systemone`, `bf_arbitrate`, `bf_succession_drill`, `bf_watchdog_health`, `bf_shadow_status`, `bf_transfer_check`
 - **Norwegian & Outbound Safety:** `bf_extract_nb` (MOD11 Org.nr, KID, NS-8405), `bf_classify_reply` (R12 fail-closed EN+NO opt-out), `bf_score_outreach` (R11 proof-first critic)
-- **Creative & Brand Governance:** `bf_brand_qa`, `bf_creative_director` (13 isolated charters + PTMC hard-guard), `bf_audience_intel` (strictly read-only retention directives)
-- **Trinity Pod & Portfolio Estate:** `bf_trinity_pod`, `bf_propose_outbox` (`PROPOSE`-only, structurally unable to execute live external sends), `bf_transfer_bus`, `bf_executive_pulse`, `bf_morning_brief`, `bf_corporate_genome`, `bf_estate_organs`, `bf_consumer_adoption`, `bf_registry`, `bf_transfer_check`, `bf_economics`
+- **Creative & Brand Governance:** `bf_brand_qa`, `bf_list_constitutions`, `bf_creative_director` (13 isolated charters + PTMC hard-guard), `bf_audience_intel` (strictly read-only retention directives)
+- **Trinity Pod & Portfolio Estate:** `bf_trinity_pod`, `bf_propose_outbox` (`PROPOSE`-only, structurally unable to execute live external sends), `bf_transfer_bus`, `bf_executive_pulse`, `bf_morning_brief`, `bf_corporate_genome`, `bf_estate_organs`, `bf_consumer_adoption`
 
 ## Hard Safety Boundaries
 

@@ -11,6 +11,7 @@ In a terminal:
 ```bash
 claude plugin marketplace add Divineartworks/egentix-studio
 claude plugin install content-studio@egentix-studio
+claude plugin install blackforge-sovereign@egentix-studio
 ```
 
 Then ask Claude Code, for example: "Make a title card: Egentix, subtitle Selg smartere i Drammen". The video lands in a new folder under `./title-card-out`.
@@ -31,3 +32,7 @@ node bin/kinetype.js check
 ## Licence
 
 MIT, see `LICENSE`. Inspired by video-shotcraft (Apache-2.0, https://github.com/Vincentwei1021/video-shotcraft); no code is copied from it.
+
+## `blackforge-sovereign` Plugin
+
+Connects Claude Code over stdio MCP to your local BlackForge Sovereign Intelligence runtime (22 EU on-prem tools, `$0` cloud API, `PROPOSE`-only Trinity outbox, read-only audience intelligence). Set `BLACKFORGE_EVOLUTION_ROOT` if installed outside `~/.thundrillium/fleet-bridge/blackforge_evolution`; exits with code `5` if the local runtime is missing.

@@ -1,0 +1,8 @@
+{
+  "name": "blackforge-sovereign",
+  "version": "0.1.0",
+  "description": "Connect Claude Code to your local BlackForge Sovereign Intelligence daemon (22 MCP tools, EU on-prem, $0 API, PROPOSE-only outbox). Runs locally; nothing leaves your machine.",
+  "author": { "name": "Egentix" },
+  "license": "MIT",
+  "keywords": ["mcp", "sovereign", "local-ai", "eu-on-prem", "brand-qa", "outreach-qa", "creative-director"]
+}

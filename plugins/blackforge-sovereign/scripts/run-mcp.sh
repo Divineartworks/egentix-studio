@@ -1,8 +1,8 @@
 #!/bin/sh
 set -eu
 
-ROOT="${BLACKFORGE_EVOLUTION_ROOT:-$HOME/.thundrillium/fleet-bridge/blackforge_evolution}"
-if [ ! -f "$ROOT/mcp_server.py" ]; then
+ROOT="${BLACKFORGE_EVOLUTION_ROOT:-}"
+if [ -z "$ROOT" ] || [ ! -f "$ROOT/mcp_server.py" ]; then
   echo "blackforge-sovereign: local BlackForge Evolution runtime not found at $ROOT (set BLACKFORGE_EVOLUTION_ROOT)." >&2
   exit 5
 fi

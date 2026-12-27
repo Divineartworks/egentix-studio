@@ -13,7 +13,7 @@
     {
       "name": "blackforge-sovereign",
       "source": "./plugins/blackforge-sovereign",
-      "description": "Local 22-tool BlackForge Sovereign Intelligence MCP plugin (EU on-prem, $0 API, PROPOSE-only outbox)"
+      "description": "Local BlackForge Sovereign Intelligence MCP plugin (requires BLACKFORGE_EVOLUTION_ROOT, $0 API, PROPOSE-only outbox)"
     }
   ]
 }

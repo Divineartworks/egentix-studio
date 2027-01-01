@@ -35,4 +35,4 @@ MIT, see `LICENSE`. Inspired by video-shotcraft (Apache-2.0, https://github.com/
 
 ## `blackforge-sovereign` Plugin
 
-Connects Claude Code over stdio MCP to your local BlackForge Sovereign Intelligence runtime (22 EU on-prem tools, `$0` cloud API, `PROPOSE`-only Trinity outbox, read-only audience intelligence). Set `BLACKFORGE_EVOLUTION_ROOT` if installed outside `~/.thundrillium/fleet-bridge/blackforge_evolution`; exits with code `5` if the local runtime is missing.
+Connects Claude Code over stdio MCP to a local BlackForge Sovereign Intelligence runtime (local MCP tools, `$0` cloud API, `PROPOSE`-only outbox, read-only audience intelligence). Set `BLACKFORGE_EVOLUTION_ROOT` to your local runtime directory; exits with code `5` if unset or missing.
